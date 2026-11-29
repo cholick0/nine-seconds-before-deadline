@@ -1,0 +1,7 @@
+# Bounty kit + local prompt (not part of the entry)
+post-x-nine-seconds-before-the-20261129-0600-kit/
+prompt.txt
+# Local assets and renders
+assets/
+*.mp4
+out/
